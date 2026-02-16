@@ -1,13 +1,247 @@
 <!doctype html>
-<html lang="en">
+<html lang="es" dir="ltr">
 <head>
   <meta charset="utf-8">
-  <title>EmpresaSoftware</title>
+  <title>JDev | Desarrollo de Software a la Medida en Colombia</title>
   <base href="/">
+
+  <!-- ====== CORE META ====== -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="JDev - Empresa de desarrollo de software en Bogotá, Colombia. Creamos aplicaciones web, apps móviles, software a la medida, cloud y hosting. Solicita tu cotización gratis.">
+  <meta name="keywords" content="desarrollo de software, empresa de software, aplicaciones web, apps móviles, software a la medida, desarrollo web Colombia, programación, JDev, cloud hosting, soporte técnico, Angular, React, Flutter, Bogotá">
+  <meta name="author" content="JDev">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <link rel="canonical" href="https://jdev.com.co/">
+
+  <!-- ====== HREFLANG (multi-idioma) ====== -->
+  <link rel="alternate" hreflang="es" href="https://jdev.com.co/">
+  <link rel="alternate" hreflang="en" href="https://jdev.com.co/?lang=en">
+  <link rel="alternate" hreflang="pt" href="https://jdev.com.co/?lang=pt">
+  <link rel="alternate" hreflang="fr" href="https://jdev.com.co/?lang=fr">
+  <link rel="alternate" hreflang="de" href="https://jdev.com.co/?lang=de">
+  <link rel="alternate" hreflang="x-default" href="https://jdev.com.co/">
+
+  <!-- ====== OPEN GRAPH (Facebook, LinkedIn, WhatsApp) ====== -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JDev">
+  <meta property="og:title" content="JDev | Desarrollo de Software a la Medida en Colombia">
+  <meta property="og:description" content="Transformamos tus ideas en soluciones digitales. Desarrollo web, apps móviles, software empresarial y cloud. Cotización gratis.">
+  <meta property="og:url" content="https://jdev.com.co/">
+  <meta property="og:image" content="https://jdev.com.co/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="JDev - Desarrollo de Software a la Medida">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+
+  <!-- ====== TWITTER CARD ====== -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JDev | Desarrollo de Software a la Medida">
+  <meta name="twitter:description" content="Transformamos tus ideas en soluciones digitales. Apps web, móviles y software empresarial.">
+  <meta name="twitter:image" content="https://jdev.com.co/assets/og-image.png">
+  <meta name="twitter:image:alt" content="JDev - Desarrollo de Software">
+
+  <!-- ====== FAVICON & ICONS ====== -->
   <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1a6cff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="JDev">
+  <meta name="application-name" content="JDev">
+  <meta name="msapplication-TileColor" content="#1a6cff">
+
+  <!-- ====== PERFORMANCE: Preconnect & Preload ====== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+
+  <!-- ====== FONTS (con font-display: swap para velocidad) ====== -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+
+  <!-- ====== ICONS ====== -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  </noscript>
+
+  <!-- ====== JSON-LD: Organization ====== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "JDev",
+    "alternateName": "JDev Software",
+    "url": "https://jdev.com.co",
+    "logo": "https://jdev.com.co/assets/og-image.png",
+    "description": "Empresa de desarrollo de software en Bogotá, Colombia. Especialistas en aplicaciones web, apps móviles, software a la medida y soluciones cloud.",
+    "email": "jesusocampo1105@gmail.com",
+    "telephone": "+573232014153",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bogotá",
+      "addressCountry": "CO"
+    },
+    "sameAs": [],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+573232014153",
+      "contactType": "sales",
+      "availableLanguage": ["Spanish", "English", "Portuguese", "French", "German"]
+    },
+    "areaServed": {
+      "@type": "GeoCircle",
+      "geoMidpoint": {
+        "@type": "GeoCoordinates",
+        "latitude": 4.711,
+        "longitude": -74.0721
+      },
+      "geoRadius": "50000"
+    }
+  }
+  </script>
+
+  <!-- ====== JSON-LD: LocalBusiness ====== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "JDev",
+    "image": "https://jdev.com.co/assets/og-image.png",
+    "url": "https://jdev.com.co",
+    "telephone": "+573232014153",
+    "email": "jesusocampo1105@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bogotá",
+      "addressRegion": "Cundinamarca",
+      "addressCountry": "CO"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    },
+    "priceRange": "$$",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "50"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Servicios de Desarrollo de Software",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Desarrollo Web", "description": "Aplicaciones web modernas con Angular, React, Vue.js" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Apps Móviles", "description": "Aplicaciones iOS y Android con Flutter y React Native" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cloud & Hosting", "description": "Infraestructura cloud con AWS, Azure, GCP" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Software a la Medida", "description": "Sistemas empresariales ERP, CRM personalizados" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Soporte & Mantenimiento", "description": "Soporte técnico continuo y optimización" } }
+      ]
+    }
+  }
+  </script>
+
+  <!-- ====== JSON-LD: FAQPage ====== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Cuánto tiempo toma desarrollar un proyecto de software?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El tiempo varía según la complejidad del proyecto. Un sitio web puede estar listo en 2-4 semanas, mientras que un sistema empresarial completo puede tomar de 2 a 6 meses. En la fase inicial hacemos un análisis detallado y te damos un cronograma preciso."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué tecnologías utilizan para el desarrollo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Trabajamos con Angular, React y Vue.js para frontend; Node.js, .NET y Java para backend; Flutter y React Native para apps móviles; y AWS, Azure o GCP para infraestructura cloud."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Ofrecen soporte después de entregar el proyecto?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, todos nuestros proyectos incluyen un período de garantía. Además, ofrecemos planes de soporte y mantenimiento continuo para asegurar que tu software funcione de manera óptima."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo es el proceso de trabajo con JDev?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nuestro proceso incluye: consulta inicial gratuita, análisis de requerimientos, diseño de la solución, desarrollo ágil con entregas parciales, pruebas de calidad, despliegue y soporte continuo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuánto cuesta desarrollar una aplicación?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El costo depende del alcance y complejidad del proyecto. Ofrecemos cotizaciones personalizadas sin compromiso. Contáctanos con tu idea y te daremos un presupuesto detallado."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Pueden trabajar con mi equipo interno de desarrollo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Por supuesto. Ofrecemos servicios de outsourcing y staff augmentation donde nuestros desarrolladores se integran con tu equipo."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- ====== JSON-LD: WebSite (search action) ====== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "JDev",
+    "url": "https://jdev.com.co",
+    "description": "Desarrollo de software a la medida en Colombia",
+    "inLanguage": ["es", "en", "pt", "fr", "de", "it", "ja", "zh", "ko", "ru"]
+  }
+  </script>
 </head>
 <body>
   <app-root></app-root>
+
+  <!-- ====== NOSCRIPT FALLBACK (para SEO y usuarios sin JS) ====== -->
+  <noscript>
+    <div style="padding:2rem;text-align:center;font-family:sans-serif;">
+      <h1>JDev - Desarrollo de Software a la Medida</h1>
+      <p>Somos una empresa de desarrollo de software en Bogotá, Colombia. Creamos aplicaciones web, apps móviles, software empresarial y soluciones cloud.</p>
+      <h2>Nuestros Servicios</h2>
+      <ul>
+        <li>Desarrollo Web - Angular, React, Vue.js, APIs REST y GraphQL</li>
+        <li>Apps Móviles - iOS, Android, Flutter, React Native</li>
+        <li>Cloud & Hosting - AWS, Azure, GCP, CI/CD, DevOps</li>
+        <li>Software a la Medida - ERP, CRM, Automatización</li>
+        <li>Soporte & Mantenimiento - Soporte técnico, actualizaciones, optimización</li>
+      </ul>
+      <h2>Contacto</h2>
+      <p>Email: jesusocampo1105@gmail.com | WhatsApp: +57 323 201 4153</p>
+      <p>Bogotá, Colombia | Lun-Vie 8:00 AM - 6:00 PM</p>
+    </div>
+  </noscript>
 </body>
 </html>

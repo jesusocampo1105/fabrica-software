@@ -1,0 +1,94 @@
+<!-- Contact CTA -->
+<section class="contact-cta" id="contacto">
+  <div class="container">
+    <div class="cta-card">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h2 class="cta-title">{{ i18n.t('cta.title') }}</h2>
+          <p class="cta-desc">{{ i18n.t('cta.desc') }}</p>
+        </div>
+        <div class="col-lg-5 text-lg-end">
+          <div class="cta-actions">
+            <a href="https://wa.me/573232014153?text=Hola%20JDev%2C%20estoy%20interesado%20en%20sus%20servicios" target="_blank" class="btn btn-light btn-lg">
+              <i class="bi bi-whatsapp me-2"></i>
+              {{ i18n.t('cta.whatsapp') }}
+            </a>
+            <a href="mailto:jesusocampo1105@gmail.com" class="btn btn-outline-light btn-lg">
+              <i class="bi bi-envelope me-2"></i>
+              jesusocampo1105&#64;gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <span class="brand-icon">J</span>
+            <span class="brand-text">JDev</span>
+          </div>
+          <p class="footer-about">{{ i18n.t('footer.about') }}</p>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-6">
+        <h4 class="footer-title">{{ i18n.t('footer.servicesTitle') }}</h4>
+        <ul class="footer-links">
+          <li><a href="#servicios">{{ i18n.t('svc1.title') }}</a></li>
+          <li><a href="#servicios">{{ i18n.t('svc2.title') }}</a></li>
+          <li><a href="#servicios">{{ i18n.t('svc3.title') }}</a></li>
+          <li><a href="#servicios">{{ i18n.t('svc4.title') }}</a></li>
+          <li><a href="#servicios">{{ i18n.t('svc5.title') }}</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6">
+        <h4 class="footer-title">{{ i18n.t('footer.companyTitle') }}</h4>
+        <ul class="footer-links">
+          <li><a href="#inicio">{{ i18n.t('nav.home') }}</a></li>
+          <li><a href="#servicios">{{ i18n.t('nav.services') }}</a></li>
+          <li><a href="#testimonios">{{ i18n.t('nav.testimonials') }}</a></li>
+          <li><a href="#faq">{{ i18n.t('nav.faq') }}</a></li>
+          <li><a href="#contacto">{{ i18n.t('nav.contact') }}</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <h4 class="footer-title">{{ i18n.t('footer.contactTitle') }}</h4>
+        <ul class="footer-contact">
+          <li>
+            <i class="bi bi-geo-alt"></i>
+            <span>{{ i18n.t('footer.location') }}</span>
+          </li>
+          <li>
+            <i class="bi bi-envelope"></i>
+            <a href="mailto:jesusocampo1105@gmail.com">jesusocampo1105&#64;gmail.com</a>
+          </li>
+          <li>
+            <i class="bi bi-whatsapp"></i>
+            <a href="https://wa.me/573232014153" target="_blank">+57 323 201 4153</a>
+          </li>
+          <li>
+            <i class="bi bi-clock"></i>
+            <span>{{ i18n.t('footer.schedule') }}</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>{{ i18n.t('footer.copyright') }}</p>
+      <div class="footer-bottom-links">
+        <a href="#">{{ i18n.t('footer.privacy') }}</a>
+        <a href="#">{{ i18n.t('footer.terms') }}</a>
+      </div>
+    </div>
+  </div>
+</footer>

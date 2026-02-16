@@ -1,0 +1,32 @@
+<!-- FAQ Section -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-5">
+        <div class="faq-intro">
+          <span class="section-badge">{{ i18n.t('faq.badge') }}</span>
+          <h2 class="section-title">{{ i18n.t('faq.title') }}</h2>
+          <p class="faq-description">{{ i18n.t('faq.desc') }}</p>
+          <a href="https://wa.me/573232014153?text=Hola%20JDev%2C%20tengo%20una%20consulta" target="_blank" class="btn btn-primary">
+            <i class="bi bi-whatsapp me-2"></i>
+            {{ i18n.t('faq.contactBtn') }}
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="faq-list">
+          <div class="faq-item" *ngFor="let key of faqKeys; let i = index"
+               [class.active]="activeIndex === i">
+            <button class="faq-question" (click)="toggle(i)">
+              <span>{{ i18n.t(key + '.q') }}</span>
+              <i class="bi" [ngClass]="activeIndex === i ? 'bi-dash' : 'bi-plus'"></i>
+            </button>
+            <div class="faq-answer" [style.max-height]="activeIndex === i ? '300px' : '0'">
+              <p>{{ i18n.t(key + '.a') }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

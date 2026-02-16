@@ -1,1 +1,173 @@
-/* You can add global styles to this file, and also import other style files */
+/* ============ LIGHT THEME (default) ============ */
+:root,
+[data-theme="light"] {
+  --primary: #1a6cff;
+  --primary-dark: #0050d4;
+  --primary-light: #e8f0fe;
+  --dark: #0d1b3e;
+  --dark-alt: #1a2744;
+  --text: #2d3748;
+  --text-light: #718096;
+  --light-bg: #f7f9fc;
+  --white: #ffffff;
+  --border: #e2e8f0;
+  --success: #38b2ac;
+  --gradient: linear-gradient(135deg, #1a6cff 0%, #0050d4 100%);
+  --card-bg: #ffffff;
+  --navbar-bg: rgba(255, 255, 255, 0.95);
+  --navbar-shadow: rgba(0, 0, 0, 0.08);
+  --hero-bg: linear-gradient(135deg, #f0f4ff 0%, #e8f0fe 50%, #f7f9fc 100%);
+  --code-bg: #0d1b3e;
+
+  /* Footer - claro: fondo blanco elegante, texto oscuro legible */
+  --footer-bg: #ffffff;
+  --footer-text: #475569;
+  --footer-heading: #0f172a;
+  --footer-link: #64748b;
+  --footer-link-hover: #1a6cff;
+  --footer-muted: #94a3b8;
+  --footer-border: #e2e8f0;
+  --footer-icon: #1a6cff;
+  --footer-brand-bg: linear-gradient(135deg, #1a6cff 0%, #0050d4 100%);
+
+  /* CTA section */
+  --cta-bg: #f8fafc;
+}
+
+/* ============ DARK THEME ============ */
+[data-theme="dark"] {
+  --primary: #4d8eff;
+  --primary-dark: #1a6cff;
+  --primary-light: #1e2d4a;
+  --dark: #f0f4ff;
+  --dark-alt: #e2e8f0;
+  --text: #cbd5e0;
+  --text-light: #a0aec0;
+  --light-bg: #0f1729;
+  --white: #141c2e;
+  --border: #2a3550;
+  --success: #38b2ac;
+  --gradient: linear-gradient(135deg, #4d8eff 0%, #1a6cff 100%);
+  --card-bg: #1a2440;
+  --navbar-bg: rgba(20, 28, 46, 0.95);
+  --navbar-shadow: rgba(0, 0, 0, 0.3);
+  --hero-bg: linear-gradient(135deg, #0f1729 0%, #141c2e 50%, #0f1729 100%);
+  --code-bg: #0a1120;
+
+  /* Footer - oscuro: fondo profundo, texto claro con buen contraste */
+  --footer-bg: #080e1a;
+  --footer-text: #94a3b8;
+  --footer-heading: #e2e8f0;
+  --footer-link: #cbd5e1;
+  --footer-link-hover: #60a5fa;
+  --footer-muted: #475569;
+  --footer-border: #1e293b;
+  --footer-icon: #60a5fa;
+  --footer-brand-bg: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+
+  /* CTA section */
+  --cta-bg: #0f172a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background-color: var(--white);
+  line-height: 1.6;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--dark);
+  transition: color 0.3s ease;
+}
+
+.section-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: var(--dark);
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  max-width: 600px;
+  margin: 0 auto 3rem;
+}
+
+.btn-primary {
+  background: var(--gradient) !important;
+  border: none !important;
+  padding: 0.75rem 2rem !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 15px rgba(26, 108, 255, 0.3) !important;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(26, 108, 255, 0.4) !important;
+}
+
+.btn-outline-primary {
+  color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  padding: 0.75rem 2rem !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+}
+
+.btn-outline-primary:hover {
+  background: var(--primary) !important;
+  color: #fff !important;
+  transform: translateY(-2px) !important;
+}
+
+section {
+  padding: 5rem 0;
+}
+
+::selection {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+/* CTA card text always white (blue gradient bg) */
+.cta-card h1,
+.cta-card h2,
+.cta-card h3,
+.cta-card p {
+  color: #fff !important;
+}

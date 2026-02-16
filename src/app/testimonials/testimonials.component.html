@@ -1,0 +1,71 @@
+<!-- Testimonials Section -->
+<section class="testimonials-section" id="testimonios">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-badge">{{ i18n.t('test.badge') }}</span>
+      <h2 class="section-title">{{ i18n.t('test.title') }}</h2>
+      <p class="section-subtitle">{{ i18n.t('test.subtitle') }}</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Testimonial 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text">{{ i18n.t('test1.text') }}</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">CM</div>
+            <div class="author-info">
+              <h4 class="author-name">{{ i18n.t('test1.name') }}</h4>
+              <span class="author-role">{{ i18n.t('test1.role') }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Testimonial 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text">{{ i18n.t('test2.text') }}</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MG</div>
+            <div class="author-info">
+              <h4 class="author-name">{{ i18n.t('test2.name') }}</h4>
+              <span class="author-role">{{ i18n.t('test2.role') }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Testimonial 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text">{{ i18n.t('test3.text') }}</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AR</div>
+            <div class="author-info">
+              <h4 class="author-name">{{ i18n.t('test3.name') }}</h4>
+              <span class="author-role">{{ i18n.t('test3.role') }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trusted-section text-center">
+      <p class="trusted-label">{{ i18n.t('test.trusted') }}</p>
+      <div class="trusted-logos">
+        <div class="trusted-logo" *ngFor="let company of companies">
+          <i [class]="company.icon"></i>
+          <span>{{ company.name }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

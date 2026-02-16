@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jdev.com.co/sitemap.xml
+
+# Bloquear archivos internos
+Disallow: /assets/icons/
+Disallow: /*.js$
+Disallow: /*.css$
+
+# Permitir crawlers de Google
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Crawl delay para bots genéricos
+User-agent: *
+Crawl-delay: 1
