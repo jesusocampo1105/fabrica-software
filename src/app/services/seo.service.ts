@@ -1,10 +1,13 @@
-import { Injectable } from '@angular/core';
+import { Injectable, Inject } from '@angular/core';
+import { DOCUMENT } from '@angular/common';
 import { Title, Meta } from '@angular/platform-browser';
+
+const SITE_URL = 'https://www.creamostupagina.com.co';
 
 const seoData: Record<string, { title: string; description: string }> = {
   es: {
     title: 'CreamosTuPagina | Desarrollo de Software a la Medida en Colombia',
-    description: 'CreamosTuPagina - Empresa de desarrollo de software en Bogotá. Creamos aplicaciones web, apps móviles, software a la medida, cloud y hosting. Cotización gratis.'
+    description: 'CreamosTuPagina - Empresa de desarrollo de software en Bogotá, Colombia. Creamos aplicaciones web, apps móviles, software a la medida, cloud y hosting. Cotización gratis.'
   },
   en: {
     title: 'CreamosTuPagina | Custom Software Development in Colombia',
@@ -54,7 +57,11 @@ const seoData: Record<string, { title: string; description: string }> = {
 
 @Injectable({ providedIn: 'root' })
 export class SeoService {
-  constructor(private titleService: Title, private metaService: Meta) {}
+  constructor(
+    private titleService: Title,
+    private metaService: Meta,
+    @Inject(DOCUMENT) private doc: Document
+  ) {}
 
   updateForLanguage(lang: string): void {
     const data = seoData[lang] || seoData['es'];
@@ -64,6 +71,129 @@ export class SeoService {
     this.metaService.updateTag({ property: 'og:description', content: data.description });
     this.metaService.updateTag({ name: 'twitter:title', content: data.title });
     this.metaService.updateTag({ name: 'twitter:description', content: data.description });
-    document.documentElement.lang = lang;
+    this.doc.documentElement.lang = lang;
+  }
+
+  updateCanonical(path: string): void {
+    const url = `${SITE_URL}${path}`;
+    let link = this.doc.querySelector('link[rel="canonical"]') as HTMLLinkElement;
+    if (link) {
+      link.href = url;
+    } else {
+      link = this.doc.createElement('link');
+      link.rel = 'canonical';
+      link.href = url;
+      this.doc.head.appendChild(link);
+    }
+    this.metaService.updateTag({ property: 'og:url', content: url });
+  }
+
+  updateForPage(options: {
+    title: string;
+    description: string;
+    path: string;
+    type?: string;
+    image?: string;
+    noindex?: boolean;
+  }): void {
+    this.titleService.setTitle(options.title);
+    this.metaService.updateTag({ name: 'description', content: options.description });
+    this.metaService.updateTag({ property: 'og:title', content: options.title });
+    this.metaService.updateTag({ property: 'og:description', content: options.description });
+    this.metaService.updateTag({ property: 'og:type', content: options.type || 'website' });
+    this.metaService.updateTag({ name: 'twitter:title', content: options.title });
+    this.metaService.updateTag({ name: 'twitter:description', content: options.description });
+
+    if (options.image) {
+      this.metaService.updateTag({ property: 'og:image', content: options.image });
+      this.metaService.updateTag({ name: 'twitter:image', content: options.image });
+    }
+
+    if (options.noindex) {
+      this.metaService.updateTag({ name: 'robots', content: 'noindex, follow' });
+    } else {
+      this.metaService.updateTag({ name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' });
+    }
+
+    this.updateCanonical(options.path);
+  }
+
+  addArticleSchema(post: {
+    title: string;
+    excerpt: string;
+    date: string;
+    author: string;
+    slug: string;
+    content: string;
+  }): void {
+    this.removeSchema('article-schema');
+    const schema = {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: post.title,
+      description: post.excerpt,
+      datePublished: post.date,
+      dateModified: post.date,
+      author: {
+        '@type': 'Organization',
+        name: post.author,
+        url: SITE_URL
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'CreamosTuPagina',
+        url: SITE_URL,
+        logo: { '@type': 'ImageObject', url: `${SITE_URL}/assets/og-image.png` }
+      },
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': `${SITE_URL}/blog/${post.slug}`
+      },
+      url: `${SITE_URL}/blog/${post.slug}`,
+      image: `${SITE_URL}/assets/og-image.png`,
+      wordCount: post.content.replace(/<[^>]*>/g, '').split(/\s+/).length
+    };
+
+    const script = this.doc.createElement('script');
+    script.type = 'application/ld+json';
+    script.id = 'article-schema';
+    script.textContent = JSON.stringify(schema);
+    this.doc.head.appendChild(script);
+  }
+
+  addBreadcrumbSchema(items: { name: string; url: string }[]): void {
+    this.removeSchema('breadcrumb-schema');
+    const schema = {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: items.map((item, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: item.name,
+        item: `${SITE_URL}${item.url}`
+      }))
+    };
+
+    const script = this.doc.createElement('script');
+    script.type = 'application/ld+json';
+    script.id = 'breadcrumb-schema';
+    script.textContent = JSON.stringify(schema);
+    this.doc.head.appendChild(script);
+  }
+
+  removeSchema(id: string): void {
+    const existing = this.doc.getElementById(id);
+    if (existing) {
+      existing.remove();
+    }
+  }
+
+  resetToHome(lang: string): void {
+    this.updateForLanguage(lang);
+    this.updateCanonical('/');
+    this.metaService.updateTag({ property: 'og:type', content: 'website' });
+    this.metaService.updateTag({ name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' });
+    this.removeSchema('article-schema');
+    this.removeSchema('breadcrumb-schema');
   }
 }

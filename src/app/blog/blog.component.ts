@@ -20,6 +20,16 @@ export class BlogComponent implements OnInit {
 
   ngOnInit(): void {
     this.posts = this.blogService.getAll();
-    this.seo.updateForLanguage(this.i18n.currentLang);
+
+    this.seo.updateForPage({
+      title: 'Blog | CreamosTuPagina - Artículos sobre Desarrollo de Software',
+      description: 'Lee nuestros artículos sobre desarrollo web, apps móviles, cloud, software a la medida y las últimas tendencias en tecnología. Guías y recursos gratuitos.',
+      path: '/blog'
+    });
+
+    this.seo.addBreadcrumbSchema([
+      { name: 'Inicio', url: '/' },
+      { name: 'Blog', url: '/blog' }
+    ]);
   }
 }
