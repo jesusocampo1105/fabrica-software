@@ -41,22 +41,21 @@
       <div class="col-lg-2 col-md-6">
         <h4 class="footer-title">{{ i18n.t('footer.servicesTitle') }}</h4>
         <ul class="footer-links">
-          <li><a href="#servicios">{{ i18n.t('svc1.title') }}</a></li>
-          <li><a href="#servicios">{{ i18n.t('svc2.title') }}</a></li>
-          <li><a href="#servicios">{{ i18n.t('svc3.title') }}</a></li>
-          <li><a href="#servicios">{{ i18n.t('svc4.title') }}</a></li>
-          <li><a href="#servicios">{{ i18n.t('svc5.title') }}</a></li>
+          <li><a routerLink="/servicios/desarrollo-web">{{ i18n.t('svc1.title') }}</a></li>
+          <li><a routerLink="/servicios/apps-moviles">{{ i18n.t('svc2.title') }}</a></li>
+          <li><a routerLink="/servicios/cloud-hosting">{{ i18n.t('svc3.title') }}</a></li>
+          <li><a routerLink="/servicios/software-a-la-medida">{{ i18n.t('svc4.title') }}</a></li>
+          <li><a routerLink="/servicios/soporte-mantenimiento">{{ i18n.t('svc5.title') }}</a></li>
         </ul>
       </div>
 
       <div class="col-lg-2 col-md-6">
         <h4 class="footer-title">{{ i18n.t('footer.companyTitle') }}</h4>
         <ul class="footer-links">
-          <li><a href="#inicio">{{ i18n.t('nav.home') }}</a></li>
-          <li><a href="#servicios">{{ i18n.t('nav.services') }}</a></li>
-          <li><a href="#testimonios">{{ i18n.t('nav.testimonials') }}</a></li>
-          <li><a href="#faq">{{ i18n.t('nav.faq') }}</a></li>
+          <li><a routerLink="/">{{ i18n.t('nav.home') }}</a></li>
+          <li><a routerLink="/precios">Precios</a></li>
           <li><a routerLink="/blog">Blog</a></li>
+          <li><a routerLink="/cotizar">Cotización</a></li>
           <li><a href="#contacto">{{ i18n.t('nav.contact') }}</a></li>
         </ul>
       </div>

@@ -1,0 +1,79 @@
+<section class="quote-hero">
+  <div class="container text-center">
+    <span class="section-badge"><i class="bi bi-file-earmark-text me-1"></i> Sin Compromiso</span>
+    <h1 class="quote-hero-title">Cotización Gratuita</h1>
+    <p class="quote-hero-desc">Cuéntanos tu proyecto y recibe un presupuesto personalizado en menos de 24 horas. Sin compromisos ni costos ocultos.</p>
+  </div>
+</section>
+
+<section class="quote-form-section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="quote-card" *ngIf="!submitted">
+          <form (ngSubmit)="onSubmit()" #quoteForm="ngForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Nombre completo *</label>
+                <input type="text" class="form-control" [(ngModel)]="form.name" name="name" required placeholder="Tu nombre">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email *</label>
+                <input type="email" class="form-control" [(ngModel)]="form.email" name="email" required placeholder="tu@email.com">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Teléfono / WhatsApp *</label>
+                <input type="tel" class="form-control" [(ngModel)]="form.phone" name="phone" required placeholder="+57 300 000 0000">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Empresa (opcional)</label>
+                <input type="text" class="form-control" [(ngModel)]="form.company" name="company" placeholder="Nombre de tu empresa">
+              </div>
+              <div class="col-md-12">
+                <label class="form-label">Tipo de proyecto *</label>
+                <select class="form-select" [(ngModel)]="form.projectType" name="projectType" required>
+                  <option value="" disabled>Selecciona una opción</option>
+                  <option *ngFor="let type of projectTypes" [value]="type">{{ type }}</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Presupuesto estimado</label>
+                <select class="form-select" [(ngModel)]="form.budget" name="budget">
+                  <option value="" disabled>Selecciona un rango</option>
+                  <option *ngFor="let b of budgets" [value]="b">{{ b }}</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Plazo esperado</label>
+                <select class="form-select" [(ngModel)]="form.timeline" name="timeline">
+                  <option value="" disabled>¿Para cuándo lo necesitas?</option>
+                  <option *ngFor="let t of timelines" [value]="t">{{ t }}</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Descripción del proyecto *</label>
+                <textarea class="form-control" [(ngModel)]="form.description" name="description" rows="5" required placeholder="Cuéntanos sobre tu proyecto: qué necesitas, funcionalidades principales, referencias de sitios similares..."></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary btn-lg w-100" [disabled]="!quoteForm.valid">
+                  <i class="bi bi-whatsapp me-2"></i>Enviar Cotización por WhatsApp
+                </button>
+                <p class="form-note">Al enviar, se abrirá WhatsApp con los datos de tu cotización para que nuestro equipo te responda directamente.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div class="quote-success text-center" *ngIf="submitted">
+          <div class="success-icon"><i class="bi bi-check-circle"></i></div>
+          <h2>¡Cotización Enviada!</h2>
+          <p>Nuestro equipo revisará tu solicitud y te responderá en menos de 24 horas por WhatsApp.</p>
+          <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a routerLink="/" class="btn btn-primary btn-lg"><i class="bi bi-house me-2"></i>Volver al Inicio</a>
+            <button class="btn btn-outline-primary btn-lg" (click)="submitted = false"><i class="bi bi-arrow-repeat me-2"></i>Enviar Otra</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,67 @@
+<section class="pricing-hero">
+  <div class="container text-center">
+    <span class="section-badge"><i class="bi bi-tag me-1"></i> Precios Transparentes</span>
+    <h1 class="pricing-hero-title">Planes y Precios</h1>
+    <p class="pricing-hero-desc">Precios claros, sin costos ocultos. Todos los precios en USD. Cada proyecto incluye consulta gratuita inicial.</p>
+  </div>
+</section>
+
+<section class="pricing-plans-section">
+  <div class="container">
+    <h2 class="section-title text-center">Desarrollo de Proyectos</h2>
+    <p class="section-subtitle">Pago único. Incluye diseño, desarrollo, testing y lanzamiento.</p>
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-4 col-md-6" *ngFor="let plan of plans">
+        <div class="pricing-card" [class.highlighted]="plan.highlighted">
+          <div class="pricing-card-header">
+            <span class="pricing-popular" *ngIf="plan.highlighted">Más Popular</span>
+            <h3 class="pricing-name">{{ plan.name }}</h3>
+            <p class="pricing-desc">{{ plan.desc }}</p>
+            <div class="pricing-price">
+              <span class="pricing-period-prefix" *ngIf="plan.period === 'desde'">desde </span>
+              <span class="pricing-amount">{{ plan.price }}</span>
+              <span class="pricing-currency"> USD</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li *ngFor="let f of plan.features"><i class="bi bi-check-circle-fill"></i> {{ f }}</li>
+          </ul>
+          <div class="pricing-card-footer">
+            <a href="https://wa.me/573232014153?text=Hola%20CreamosTuPagina%2C%20me%20interesa%20el%20plan%20{{ plan.name }}" target="_blank" rel="noopener noreferrer" class="btn btn-pricing" [class.btn-pricing-highlight]="plan.highlighted">
+              {{ plan.cta }} <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="maintenance-section">
+  <div class="container">
+    <h2 class="section-title text-center">Planes de Soporte Mensual</h2>
+    <p class="section-subtitle">Mantén tu software actualizado, seguro y optimizado.</p>
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-4 col-md-6" *ngFor="let m of maintenancePlans">
+        <div class="card-base maintenance-card">
+          <h3 class="maintenance-name">{{ m.name }}</h3>
+          <div class="maintenance-price">{{ m.price }} <span>USD/mes</span></div>
+          <ul class="maintenance-features">
+            <li *ngFor="let f of m.features"><i class="bi bi-check2"></i> {{ f }}</li>
+          </ul>
+          <a href="https://wa.me/573232014153?text=Hola%20CreamosTuPagina%2C%20me%20interesa%20el%20plan%20de%20soporte%20{{ m.name }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary w-100">Contratar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing-note-section">
+  <div class="container">
+    <div class="pricing-note text-center">
+      <h2 class="section-title">¿Necesitas algo diferente?</h2>
+      <p>Cada proyecto es único. Si ningún plan se ajusta a lo que necesitas, contáctanos para una cotización 100% personalizada.</p>
+      <a routerLink="/cotizar" class="btn btn-primary btn-lg"><i class="bi bi-file-text me-2"></i>Solicitar Cotización Personalizada</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,241 @@
+.pricing-hero {
+  background: var(--hero-bg);
+  padding: 8rem 0 4rem;
+  text-align: center;
+}
+
+.pricing-hero-title {
+  font-size: 2.75rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: var(--dark);
+}
+
+.pricing-hero-desc {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.pricing-plans-section {
+  padding: 5rem 0;
+  background: var(--white);
+}
+
+.pricing-card {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  padding: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.pricing-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(26, 108, 255, 0.1);
+}
+
+.pricing-card.highlighted {
+  border-color: var(--primary);
+  box-shadow: 0 10px 40px rgba(26, 108, 255, 0.15);
+  transform: scale(1.03);
+}
+
+.pricing-card.highlighted:hover {
+  transform: scale(1.03) translateY(-5px);
+}
+
+.pricing-card-header {
+  padding: 2rem 2rem 1.5rem;
+  text-align: center;
+  position: relative;
+}
+
+.pricing-popular {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--gradient);
+  color: #fff;
+  padding: 0.3rem 1.25rem;
+  border-radius: 0 0 10px 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pricing-name {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--dark);
+  margin-bottom: 0.5rem;
+}
+
+.pricing-desc {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin-bottom: 1.25rem;
+}
+
+.pricing-price {
+  margin-bottom: 0.5rem;
+}
+
+.pricing-amount {
+  font-size: 2.75rem;
+  font-weight: 800;
+  color: var(--dark);
+}
+
+.pricing-currency {
+  font-size: 1rem;
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+.pricing-period-prefix {
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+.pricing-features {
+  list-style: none;
+  padding: 0 2rem;
+  margin: 0;
+  flex: 1;
+}
+
+.pricing-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.5rem 0;
+  font-size: 0.9rem;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+
+.pricing-features li:last-child {
+  border-bottom: none;
+}
+
+.pricing-features i {
+  color: var(--primary);
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+}
+
+.pricing-card-footer {
+  padding: 1.5rem 2rem 2rem;
+}
+
+.btn-pricing {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  background: transparent;
+  transition: all 0.3s ease;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-pricing:hover {
+  background: var(--primary);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.btn-pricing-highlight {
+  background: var(--gradient);
+  color: #fff;
+  border-color: transparent;
+}
+
+.btn-pricing-highlight:hover {
+  box-shadow: 0 6px 20px rgba(26, 108, 255, 0.4);
+  color: #fff;
+}
+
+/* Maintenance */
+.maintenance-section {
+  padding: 5rem 0;
+  background: var(--light-bg);
+}
+
+.maintenance-card {
+  text-align: center;
+}
+
+.maintenance-name {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--dark);
+  margin-bottom: 0.75rem;
+}
+
+.maintenance-price {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+}
+
+.maintenance-price span {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.maintenance-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  text-align: left;
+}
+
+.maintenance-features li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.maintenance-features i {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+/* Note section */
+.pricing-note-section {
+  padding: 5rem 0;
+  background: var(--white);
+}
+
+.pricing-note p {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 767px) {
+  .pricing-hero-title { font-size: 2rem; }
+  .pricing-card.highlighted { transform: none; }
+  .pricing-card.highlighted:hover { transform: translateY(-5px); }
+}

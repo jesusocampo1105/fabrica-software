@@ -1,0 +1,121 @@
+<div *ngIf="service">
+  <!-- Hero -->
+  <section class="service-hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <span class="section-badge"><i class="bi" [ngClass]="service.icon"></i> {{ service.title }}</span>
+          <h1 class="service-hero-title">{{ service.heroTitle }}</h1>
+          <p class="service-hero-desc">{{ service.heroDesc }}</p>
+          <div class="service-hero-cta">
+            <a href="https://wa.me/573232014153?text=Hola%20CreamosTuPagina%2C%20me%20interesa%20el%20servicio%20de%20{{ service.title }}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              <i class="bi bi-whatsapp me-2"></i>Cotización Gratis
+            </a>
+            <a routerLink="/cotizar" class="btn btn-outline-primary btn-lg">
+              <i class="bi bi-file-text me-2"></i>Solicitar Cotización
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5 d-none d-lg-block text-center">
+          <div class="service-hero-icon">
+            <i class="bi" [ngClass]="service.icon"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="service-features-section">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="section-title">¿Qué incluye?</h2>
+        <p class="section-subtitle">Todo lo que necesitas para tu proyecto de {{ service.title | lowercase }}</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6" *ngFor="let feat of service.features">
+          <div class="card-base feature-card">
+            <div class="feature-icon"><i class="bi" [ngClass]="feat.icon"></i></div>
+            <h3 class="feature-title">{{ feat.title }}</h3>
+            <p class="feature-desc">{{ feat.desc }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="service-process-section">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="section-title">Nuestro Proceso</h2>
+        <p class="section-subtitle">Metodología ágil con entregas parciales y comunicación constante</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" *ngFor="let step of service.process">
+          <div class="process-card">
+            <span class="process-step">{{ step.step }}</span>
+            <h3 class="process-title">{{ step.title }}</h3>
+            <p class="process-desc">{{ step.desc }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technologies -->
+  <section class="service-tech-section">
+    <div class="container text-center">
+      <h2 class="section-title">Tecnologías</h2>
+      <div class="tech-tags">
+        <span class="tech-tag" *ngFor="let tech of service.technologies">{{ tech }}</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="service-faq-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-5">
+          <h2 class="section-title">Preguntas Frecuentes</h2>
+          <p class="faq-lead">¿Tienes dudas? Aquí respondemos las más comunes sobre {{ service.title | lowercase }}.</p>
+          <a routerLink="/cotizar" class="btn btn-primary">
+            <i class="bi bi-chat-dots me-2"></i>Más preguntas? Escríbenos
+          </a>
+        </div>
+        <div class="col-lg-7">
+          <div class="faq-list">
+            <div class="faq-item" *ngFor="let item of service.faq; let i = index" [class.active]="activeFaq === i">
+              <button class="faq-question" (click)="toggleFaq(i)">
+                <span>{{ item.q }}</span>
+                <i class="bi" [ngClass]="activeFaq === i ? 'bi-dash' : 'bi-plus'"></i>
+              </button>
+              <div class="faq-answer" [style.max-height]="activeFaq === i ? '300px' : '0'">
+                <p>{{ item.a }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="service-cta-section">
+    <div class="container">
+      <div class="cta-card text-center p-5">
+        <h2>¿Listo para empezar tu proyecto?</h2>
+        <p class="mb-4">Primera consulta gratuita. Te respondemos en menos de 2 horas.</p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="https://wa.me/573232014153" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-lg">
+            <i class="bi bi-whatsapp me-2"></i>WhatsApp
+          </a>
+          <a routerLink="/cotizar" class="btn btn-outline-light btn-lg">
+            <i class="bi bi-file-text me-2"></i>Formulario de Cotización
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

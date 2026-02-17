@@ -1,5 +1,6 @@
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
+import { FormsModule } from '@angular/forms';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
@@ -11,6 +12,9 @@ import { FAQComponent } from './faq/faq.component';
 import { TestimonialsComponent } from './testimonials/testimonials.component';
 import { BlogComponent } from './blog/blog.component';
 import { BlogPostComponent } from './blog/blog-post.component';
+import { ServicesLandingComponent } from './services-landing/services-landing.component';
+import { PricingComponent } from './pricing/pricing.component';
+import { QuoteComponent } from './quote/quote.component';
 
 @NgModule({
   declarations: [
@@ -22,10 +26,14 @@ import { BlogPostComponent } from './blog/blog-post.component';
     FAQComponent,
     TestimonialsComponent,
     BlogComponent,
-    BlogPostComponent
+    BlogPostComponent,
+    ServicesLandingComponent,
+    PricingComponent,
+    QuoteComponent
   ],
   imports: [
     BrowserModule,
+    FormsModule,
     AppRoutingModule
   ],
   bootstrap: [AppComponent]

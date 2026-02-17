@@ -240,6 +240,256 @@ export class BlogService {
 <h2>Nuestro servicio de soporte</h2>
 <p>En <strong>CreamosTuPagina</strong> ofrecemos planes de mantenimiento flexibles que incluyen monitoreo 24/7, actualizaciones de seguridad, optimización de rendimiento y soporte técnico prioritario. No dejes que tu inversión en software se deteriore. Contáctanos para conocer nuestros planes.</p>
       `
+    },
+    {
+      slug: 'cuanto-cuesta-una-pagina-web-en-colombia',
+      title: '¿Cuánto cuesta una página web en Colombia en 2026?',
+      excerpt: 'Desglosamos los costos reales de crear una página web profesional en Colombia según tipo, funcionalidades y nivel de personalización.',
+      category: 'Desarrollo Web',
+      icon: 'bi-currency-dollar',
+      date: '2026-02-14',
+      readTime: 7,
+      author: 'CreamosTuPagina',
+      content: `
+<p>Una de las preguntas más frecuentes que recibimos es <strong>"¿cuánto cuesta hacer una página web?"</strong>. La respuesta depende de varios factores, pero en este artículo te damos rangos reales basados en el mercado colombiano.</p>
+
+<h2>Tipos de página web y sus costos</h2>
+
+<h3>Landing Page (Página de aterrizaje)</h3>
+<p>Una sola página con toda la información de tu negocio. Ideal para campañas específicas o negocios que están empezando.</p>
+<ul>
+<li><strong>Costo:</strong> $200 - $500 USD</li>
+<li><strong>Tiempo:</strong> 1-2 semanas</li>
+<li><strong>Incluye:</strong> Diseño responsive, formulario de contacto, SEO básico</li>
+</ul>
+
+<h3>Sitio Web Informativo (5-10 páginas)</h3>
+<p>El más común para empresas. Incluye inicio, servicios, nosotros, blog y contacto.</p>
+<ul>
+<li><strong>Costo:</strong> $499 - $1,500 USD</li>
+<li><strong>Tiempo:</strong> 2-4 semanas</li>
+<li><strong>Incluye:</strong> Diseño personalizado, SEO, Google Analytics, hosting primer año</li>
+</ul>
+
+<h3>Aplicación Web</h3>
+<p>Sitios con funcionalidades avanzadas: panel de administración, base de datos, sistema de usuarios.</p>
+<ul>
+<li><strong>Costo:</strong> $1,500 - $5,000 USD</li>
+<li><strong>Tiempo:</strong> 4-8 semanas</li>
+<li><strong>Incluye:</strong> CMS, blog, integraciones, funcionalidades personalizadas</li>
+</ul>
+
+<h3>E-commerce (Tienda Online)</h3>
+<p>Tienda virtual con carrito de compras, pagos en línea y gestión de inventario.</p>
+<ul>
+<li><strong>Costo:</strong> $2,000 - $8,000 USD</li>
+<li><strong>Tiempo:</strong> 4-10 semanas</li>
+<li><strong>Incluye:</strong> Pasarela de pagos, inventario, despachos, reportes</li>
+</ul>
+
+<h2>¿Qué factores afectan el precio?</h2>
+<ul>
+<li><strong>Diseño:</strong> Plantilla vs diseño personalizado</li>
+<li><strong>Funcionalidades:</strong> Formularios, chat, reservas, pagos</li>
+<li><strong>Contenido:</strong> ¿Ya tienes textos y fotos o necesitas que los creemos?</li>
+<li><strong>Integraciones:</strong> WhatsApp, redes sociales, CRM, facturación</li>
+<li><strong>SEO:</strong> Básico (incluido) vs avanzado (servicio adicional)</li>
+</ul>
+
+<h2>Costos recurrentes</h2>
+<p>Además del desarrollo, ten en cuenta estos costos mensuales/anuales:</p>
+<ul>
+<li><strong>Hosting:</strong> $5 - $50 USD/mes</li>
+<li><strong>Dominio (.com.co):</strong> $10 - $30 USD/año</li>
+<li><strong>SSL:</strong> Generalmente gratuito con el hosting</li>
+<li><strong>Mantenimiento:</strong> $50 - $300 USD/mes (opcional pero recomendado)</li>
+</ul>
+
+<h2>Conclusión</h2>
+<p>En <strong>CreamosTuPagina</strong> ofrecemos cotizaciones transparentes y personalizadas. No importa tu presupuesto, tenemos una solución que se adapta a tus necesidades. Contáctanos para una consulta gratuita.</p>
+      `
+    },
+    {
+      slug: 'que-es-un-erp-y-por-que-tu-empresa-lo-necesita',
+      title: '¿Qué es un ERP y por qué tu empresa lo necesita?',
+      excerpt: 'Descubre qué es un sistema ERP, cómo funciona y por qué puede transformar la eficiencia operativa de tu empresa.',
+      category: 'Software a la Medida',
+      icon: 'bi-diagram-3',
+      date: '2026-02-12',
+      readTime: 8,
+      author: 'CreamosTuPagina',
+      content: `
+<p>Si tu empresa maneja inventarios, ventas, contabilidad, recursos humanos y producción en hojas de Excel o sistemas separados, un <strong>ERP (Enterprise Resource Planning)</strong> puede cambiar completamente la forma en que operas.</p>
+
+<h2>¿Qué es un ERP?</h2>
+<p>Un ERP es un sistema de software que integra todos los procesos de tu empresa en una sola plataforma. En vez de tener un programa para inventario, otro para contabilidad y otro para ventas, un ERP centraliza toda la información.</p>
+
+<h2>Beneficios principales</h2>
+
+<h3>1. Una sola fuente de verdad</h3>
+<p>Todos los departamentos acceden a la misma información actualizada en tiempo real. Se acabaron las discrepancias entre lo que dice ventas y lo que dice bodega.</p>
+
+<h3>2. Automatización de procesos</h3>
+<p>Tareas repetitivas como generar facturas, actualizar inventario después de una venta, o enviar recordatorios de pago se hacen automáticamente.</p>
+
+<h3>3. Reportes y decisiones inteligentes</h3>
+<p>Dashboards en tiempo real que te muestran ventas, gastos, inventario y rentabilidad. Toma decisiones basadas en datos, no en intuición.</p>
+
+<h3>4. Reducción de errores</h3>
+<p>Al eliminar la entrada manual de datos y la duplicación de información, los errores se reducen hasta un <strong>90%</strong>.</p>
+
+<h3>5. Escalabilidad</h3>
+<p>A medida que tu empresa crece, el ERP crece contigo. Agrega módulos, usuarios y funcionalidades sin cambiar de sistema.</p>
+
+<h2>¿Cuándo necesitas un ERP?</h2>
+<ul>
+<li>Usas más de 3 herramientas diferentes para gestionar tu negocio</li>
+<li>Pasas horas creando reportes manualmente</li>
+<li>No tienes visibilidad en tiempo real de tu inventario o ventas</li>
+<li>Los errores de datos te están costando dinero</li>
+<li>Tu equipo pierde tiempo en tareas que podrían automatizarse</li>
+</ul>
+
+<h2>ERP genérico vs ERP a la medida</h2>
+<p>Los ERP genéricos (SAP, Oracle) son potentes pero costosos y rígidos. Un ERP a la medida se adapta 100% a TUS procesos, cuesta significativamente menos y no pagas licencias mensuales por usuario.</p>
+
+<h2>Conclusión</h2>
+<p>En <strong>CreamosTuPagina</strong> desarrollamos ERPs a la medida que se adaptan a tu industria y procesos. Desde sistemas simples de inventario hasta plataformas empresariales completas. Agenda una consulta gratuita.</p>
+      `
+    },
+    {
+      slug: 'como-elegir-empresa-de-desarrollo-de-software',
+      title: 'Cómo elegir la mejor empresa de desarrollo de software',
+      excerpt: 'Guía práctica con los criterios más importantes para elegir un proveedor de desarrollo de software confiable y competente.',
+      category: 'Consultoría',
+      icon: 'bi-building-check',
+      date: '2026-02-08',
+      readTime: 6,
+      author: 'CreamosTuPagina',
+      content: `
+<p>Elegir la empresa correcta para desarrollar tu software puede ser la diferencia entre un proyecto exitoso y una pesadilla costosa. Aquí te damos los <strong>criterios clave</strong> para tomar la mejor decisión.</p>
+
+<h2>1. Portafolio y experiencia comprobable</h2>
+<p>Pide ver proyectos anteriores similares al tuyo. Una empresa seria tendrá un portafolio con casos de éxito reales. Mejor aún si puedes hablar con clientes anteriores.</p>
+
+<h2>2. Tecnologías que utilizan</h2>
+<p>Asegúrate de que usen tecnologías modernas y mantenidas. Desconfía de empresas que solo trabajan con una tecnología, sin importar el tipo de proyecto. Cada proyecto requiere la herramienta adecuada.</p>
+
+<h2>3. Proceso de trabajo claro</h2>
+<p>Busca empresas con metodologías ágiles, entregas parciales y comunicación constante. Huye de quienes desaparecen por meses y solo muestran el producto al final.</p>
+
+<h2>4. Comunicación y transparencia</h2>
+<p>¿Responden rápido? ¿Explican conceptos técnicos en lenguaje simple? ¿Te dan acceso al progreso del proyecto? La comunicación es el factor #1 en el éxito de un proyecto de software.</p>
+
+<h2>5. Soporte post-desarrollo</h2>
+<p>El lanzamiento no es el final. Pregunta qué ofrecen después: garantía, corrección de bugs, planes de mantenimiento, actualizaciones. Un proveedor que no ofrece soporte te dejará solo cuando más lo necesites.</p>
+
+<h2>6. Precio vs valor</h2>
+<p>El más barato rara vez es la mejor opción. Compara propuestas considerando: alcance, tecnología, plazos, garantía y soporte. Una inversión mayor en desarrollo de calidad te ahorra costos de corrección a largo plazo.</p>
+
+<h2>Red flags (señales de alerta)</h2>
+<ul>
+<li>Prometen todo por muy poco dinero</li>
+<li>No tienen contrato formal ni alcance documentado</li>
+<li>No muestran portafolio o proyectos anteriores</li>
+<li>Tiempos de respuesta superiores a 48 horas</li>
+<li>No ofrecen garantía ni soporte post-desarrollo</li>
+</ul>
+
+<h2>Conclusión</h2>
+<p>En <strong>CreamosTuPagina</strong> cumplimos todos estos criterios: portafolio comprobable, tecnologías modernas, metodología ágil, comunicación constante y soporte continuo. Contáctanos para una consulta gratuita sin compromiso.</p>
+      `
+    },
+    {
+      slug: 'tendencias-desarrollo-web-2026',
+      title: '7 Tendencias de Desarrollo Web que dominarán el 2026',
+      excerpt: 'Conoce las tecnologías y tendencias que están definiendo el futuro del desarrollo web este año.',
+      category: 'Tecnología',
+      icon: 'bi-rocket-takeoff',
+      date: '2026-02-02',
+      readTime: 7,
+      author: 'CreamosTuPagina',
+      content: `
+<p>El desarrollo web evoluciona constantemente. Mantenerse actualizado es crucial para crear productos competitivos. Estas son las <strong>7 tendencias</strong> más importantes del 2026.</p>
+
+<h2>1. Inteligencia Artificial integrada</h2>
+<p>Los chatbots con IA, la generación de contenido automatizada, y las recomendaciones personalizadas ya no son opcionales. Herramientas como GPT y Gemini se integran directamente en las aplicaciones web para mejorar la experiencia del usuario.</p>
+
+<h2>2. Edge Computing y Server Components</h2>
+<p>Frameworks como Next.js y Angular están adoptando Server Components que renderizan en el servidor más cercano al usuario (edge). Esto reduce la latencia y mejora significativamente los Core Web Vitals.</p>
+
+<h2>3. Progressive Web Apps (PWA) evolucionadas</h2>
+<p>Las PWAs ahora soportan notificaciones push en iOS, acceso a hardware del dispositivo y funcionamiento offline completo. Son una alternativa real a las apps nativas para muchos casos de uso.</p>
+
+<h2>4. WebAssembly (Wasm) en producción</h2>
+<p>WebAssembly permite ejecutar código de alto rendimiento directamente en el navegador. Esto abre la puerta a aplicaciones complejas (CAD, edición de video, juegos) que antes solo eran posibles como software de escritorio.</p>
+
+<h2>5. Diseño con IA generativa</h2>
+<p>Herramientas de diseño asistido por IA están acelerando el proceso de UI/UX. Los diseñadores usan IA para generar variaciones, optimizar layouts y crear prototipos en minutos en vez de días.</p>
+
+<h2>6. Micro-frontends</h2>
+<p>Las empresas grandes están adoptando micro-frontends: dividir la interfaz en módulos independientes que pueden desarrollarse, desplegarse y escalarse por separado. Similar a microservicios pero en el frontend.</p>
+
+<h2>7. Green Web Development</h2>
+<p>La sostenibilidad llega al desarrollo web. Optimizar el consumo de energía, reducir el peso de las páginas y elegir hosting con energía renovable son tendencias crecientes que además mejoran el rendimiento.</p>
+
+<h2>Conclusión</h2>
+<p>En <strong>CreamosTuPagina</strong> estamos al día con todas estas tendencias. Implementamos las tecnologías más modernas para asegurar que tu proyecto no solo funcione hoy, sino que esté preparado para el futuro.</p>
+      `
+    },
+    {
+      slug: 'diferencia-pagina-web-aplicacion-web',
+      title: 'Diferencia entre página web y aplicación web: ¿Qué necesitas?',
+      excerpt: 'Entiende las diferencias clave entre un sitio web estático y una aplicación web dinámica para elegir lo correcto para tu negocio.',
+      category: 'Desarrollo Web',
+      icon: 'bi-layers',
+      date: '2026-01-25',
+      readTime: 5,
+      author: 'CreamosTuPagina',
+      content: `
+<p>Muchos clientes nos contactan pidiendo "una página web" cuando en realidad necesitan una "aplicación web", o viceversa. Entender la diferencia te ayudará a <strong>definir mejor tu proyecto</strong> y optimizar tu inversión.</p>
+
+<h2>¿Qué es una página web?</h2>
+<p>Una página web (o sitio web) es principalmente informativa. Muestra contenido que los visitantes pueden leer pero con el que no interactúan mucho más allá de navegar entre páginas y llenar un formulario de contacto.</p>
+<p><strong>Ejemplos:</strong> Sitio corporativo, portafolio, blog, landing page.</p>
+
+<h2>¿Qué es una aplicación web?</h2>
+<p>Una aplicación web es un software que funciona en el navegador. Los usuarios interactúan activamente: crean cuentas, suben contenido, hacen transacciones, generan reportes, etc.</p>
+<p><strong>Ejemplos:</strong> Gmail, Netflix, Trello, un sistema de inventario, un CRM, una tienda online.</p>
+
+<h2>Diferencias clave</h2>
+
+<h3>Interactividad</h3>
+<p><strong>Página web:</strong> El usuario consume contenido pasivamente.<br><strong>Aplicación web:</strong> El usuario interactúa, crea y modifica datos.</p>
+
+<h3>Complejidad técnica</h3>
+<p><strong>Página web:</strong> Frontend con poco o nada de backend.<br><strong>Aplicación web:</strong> Frontend + Backend + Base de datos + Autenticación.</p>
+
+<h3>Costo</h3>
+<p><strong>Página web:</strong> $200 - $1,500 USD.<br><strong>Aplicación web:</strong> $1,500 - $50,000+ USD.</p>
+
+<h3>Mantenimiento</h3>
+<p><strong>Página web:</strong> Mínimo, actualizar contenido ocasionalmente.<br><strong>Aplicación web:</strong> Requiere mantenimiento continuo, actualizaciones de seguridad y optimización.</p>
+
+<h2>¿Qué necesitas tú?</h2>
+<p>Necesitas una <strong>página web</strong> si:</p>
+<ul>
+<li>Solo quieres presencia online para tu negocio</li>
+<li>Tu objetivo es que te encuentren en Google</li>
+<li>No necesitas que los usuarios inicien sesión o hagan transacciones</li>
+</ul>
+
+<p>Necesitas una <strong>aplicación web</strong> si:</p>
+<ul>
+<li>Los usuarios necesitan crear cuentas o perfiles</li>
+<li>Hay flujos de trabajo complejos (pedidos, reservas, pagos)</li>
+<li>Necesitas dashboards, reportes o gestión de datos</li>
+<li>Quieres automatizar procesos de tu empresa</li>
+</ul>
+
+<h2>Conclusión</h2>
+<p>En <strong>CreamosTuPagina</strong> te ayudamos a definir exactamente qué necesitas. Agenda una consulta gratuita y diseñamos la solución perfecta para tu caso.</p>
+      `
     }
   ];
 
