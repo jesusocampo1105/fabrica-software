@@ -1,0 +1,33 @@
+<section class="blog-hero">
+  <div class="container text-center">
+    <span class="section-badge">Blog</span>
+    <h1 class="blog-hero-title">Nuestro Blog</h1>
+    <p class="blog-hero-desc">Artículos, guías y recursos sobre desarrollo de software, tecnología y transformación digital.</p>
+  </div>
+</section>
+
+<section class="blog-list">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6" *ngFor="let post of posts">
+        <a [routerLink]="['/blog', post.slug]" class="blog-card-link">
+          <article class="card-base blog-card">
+            <div class="blog-card-icon">
+              <i class="bi" [ngClass]="post.icon"></i>
+            </div>
+            <div class="blog-card-meta">
+              <span class="blog-card-category">{{ post.category }}</span>
+              <span class="blog-card-date">{{ post.date }}</span>
+            </div>
+            <h2 class="blog-card-title">{{ post.title }}</h2>
+            <p class="blog-card-excerpt">{{ post.excerpt }}</p>
+            <div class="blog-card-footer">
+              <span class="blog-card-read">Leer artículo <i class="bi bi-arrow-right"></i></span>
+              <span class="blog-card-time"><i class="bi bi-clock"></i> {{ post.readTime }} min</span>
+            </div>
+          </article>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

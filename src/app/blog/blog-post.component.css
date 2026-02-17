@@ -1,0 +1,189 @@
+/* ============ POST HEADER ============ */
+.post-header {
+  background: var(--hero-bg);
+  padding: 8rem 0 3rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+  transition: gap 0.2s ease;
+}
+
+.back-link:hover {
+  gap: 0.75rem;
+  color: var(--primary-dark);
+}
+
+.post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.post-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary);
+  background: var(--primary-light);
+  padding: 0.3rem 0.8rem;
+  border-radius: 8px;
+}
+
+.post-date,
+.post-time {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.post-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  max-width: 800px;
+  color: var(--dark);
+}
+
+.post-excerpt {
+  font-size: 1.15rem;
+  color: var(--text-light);
+  line-height: 1.8;
+  max-width: 700px;
+  margin-bottom: 2rem;
+}
+
+.post-author {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Author avatar/name/role use global shared styles from styles.css */
+.post-author .author-avatar {
+  width: 44px;
+  height: 44px;
+  font-size: 1rem;
+}
+
+/* ============ POST BODY ============ */
+.post-body {
+  padding: 4rem 0 5rem;
+  background: var(--white);
+}
+
+.post-content {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: var(--text);
+}
+
+.post-content h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--dark);
+}
+
+.post-content h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: var(--dark);
+}
+
+.post-content p {
+  margin-bottom: 1.25rem;
+  color: var(--text);
+}
+
+.post-content strong {
+  color: var(--dark);
+}
+
+.post-content ul,
+.post-content ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.post-content li {
+  margin-bottom: 0.5rem;
+  color: var(--text);
+  list-style: disc;
+}
+
+/* ============ POST CTA ============ */
+.post-cta {
+  margin-top: 3rem;
+  padding: 2.5rem;
+  background: var(--primary-light);
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.post-cta h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.post-cta p {
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+/* ============ POST NAV ============ */
+.post-nav {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.post-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: gap 0.2s ease;
+}
+
+.post-nav-link:hover {
+  gap: 0.75rem;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 767px) {
+  .post-title {
+    font-size: 1.75rem;
+  }
+
+  .post-header {
+    padding: 6rem 0 2rem;
+  }
+}
