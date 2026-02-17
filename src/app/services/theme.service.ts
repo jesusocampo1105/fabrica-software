@@ -5,7 +5,7 @@ export class ThemeService {
   private darkMode = false;
 
   constructor() {
-    const saved = localStorage.getItem('jdev-theme');
+    const saved = localStorage.getItem('ctp-theme');
     if (saved) {
       this.darkMode = saved === 'dark';
     } else {
@@ -20,7 +20,7 @@ export class ThemeService {
 
   toggle(): void {
     this.darkMode = !this.darkMode;
-    localStorage.setItem('jdev-theme', this.darkMode ? 'dark' : 'light');
+    localStorage.setItem('ctp-theme', this.darkMode ? 'dark' : 'light');
     this.applyTheme();
   }
 

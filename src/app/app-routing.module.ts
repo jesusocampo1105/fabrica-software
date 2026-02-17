@@ -1,28 +1,18 @@
 import { NgModule } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import {RouterModule, Routes} from "@angular/router"
-
-import { AppComponent } from './app.component';
-import { ServicesComponent } from './services/services.component';
-import { HeaderComponent } from './header/header.component';
-
+import { RouterModule, Routes } from '@angular/router';
+import { HomeComponent } from './home/home.component';
+import { BlogComponent } from './blog/blog.component';
+import { BlogPostComponent } from './blog/blog-post.component';
 
 const routes: Routes = [
-  { path: '', component: HeaderComponent },
-  { path: 'servicios', component: ServicesComponent }
+  { path: '', component: HomeComponent },
+  { path: 'blog', component: BlogComponent },
+  { path: 'blog/:slug', component: BlogPostComponent },
+  { path: '**', redirectTo: '' }
 ];
 
-
 @NgModule({
-  declarations: [],
-  imports: [
-    CommonModule,
-    RouterModule.forRoot(routes)
-  ],
-
-  exports: [
-    RouterModule
-  ],
-
+  imports: [RouterModule.forRoot(routes, { scrollPositionRestoration: 'enabled' })],
+  exports: [RouterModule]
 })
-export class AppRoutingModule { }
+export class AppRoutingModule {}

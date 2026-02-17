@@ -16,7 +16,7 @@
 .cta-title {
   font-size: 2rem;
   font-weight: 800;
-  color: #fff !important;
+  color: inherit;
   margin-bottom: 0.75rem;
 }
 
@@ -24,7 +24,7 @@
   font-size: 1.1rem;
   opacity: 0.9;
   margin: 0;
-  color: #fff !important;
+  color: inherit;
 }
 
 .cta-actions {

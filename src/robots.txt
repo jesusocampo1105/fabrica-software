@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jdev.com.co/sitemap.xml
+Sitemap: https://www.creamostupagina.com.co/sitemap.xml
 
 # Bloquear archivos internos
 Disallow: /assets/icons/

@@ -19,7 +19,7 @@
   --hero-bg: linear-gradient(135deg, #f0f4ff 0%, #e8f0fe 50%, #f7f9fc 100%);
   --code-bg: #0d1b3e;
 
-  /* Footer - claro: fondo blanco elegante, texto oscuro legible */
+  /* Footer */
   --footer-bg: #ffffff;
   --footer-text: #475569;
   --footer-heading: #0f172a;
@@ -54,7 +54,7 @@
   --hero-bg: linear-gradient(135deg, #0f1729 0%, #141c2e 50%, #0f1729 100%);
   --code-bg: #0a1120;
 
-  /* Footer - oscuro: fondo profundo, texto claro con buen contraste */
+  /* Footer */
   --footer-bg: #080e1a;
   --footer-text: #94a3b8;
   --footer-heading: #e2e8f0;
@@ -69,7 +69,10 @@
   --cta-bg: #0f172a;
 }
 
-* {
+/* ============ RESET ============ */
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -93,10 +96,16 @@ a {
   color: inherit;
 }
 
+button,
+input,
+select,
+textarea {
+  color: inherit;
+  font-family: inherit;
+}
+
 ul {
   list-style: none;
-  padding: 0;
-  margin: 0;
 }
 
 img {
@@ -109,6 +118,22 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.2;
   color: var(--dark);
   transition: color 0.3s ease;
+}
+
+/* ============ SECTIONS ============ */
+section {
+  padding: 5rem 0;
+}
+
+.section-badge {
+  display: inline-block;
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 0.4rem 1.25rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
 }
 
 .section-title {
@@ -125,49 +150,111 @@ h1, h2, h3, h4, h5, h6 {
   margin: 0 auto 3rem;
 }
 
-.btn-primary {
-  background: var(--gradient) !important;
-  border: none !important;
-  padding: 0.75rem 2rem !important;
-  font-weight: 600 !important;
-  border-radius: 8px !important;
-  transition: all 0.3s ease !important;
-  box-shadow: 0 4px 15px rgba(26, 108, 255, 0.3) !important;
+/* ============ SHARED CARD STYLES ============ */
+.card-base {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2rem;
+  height: 100%;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
 }
 
-.btn-primary:hover {
-  transform: translateY(-2px) !important;
-  box-shadow: 0 6px 20px rgba(26, 108, 255, 0.4) !important;
+.card-base:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(26, 108, 255, 0.1);
+  border-color: transparent;
 }
 
-.btn-outline-primary {
-  color: var(--primary) !important;
-  border-color: var(--primary) !important;
-  padding: 0.75rem 2rem !important;
-  font-weight: 600 !important;
-  border-radius: 8px !important;
-  transition: all 0.3s ease !important;
+.card-base::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
 }
 
-.btn-outline-primary:hover {
-  background: var(--primary) !important;
-  color: #fff !important;
-  transform: translateY(-2px) !important;
+.card-base:hover::before {
+  transform: scaleX(1);
 }
 
-section {
-  padding: 5rem 0;
+/* ============ SHARED AUTHOR STYLES ============ */
+.author-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: var(--gradient);
+  color: #fff;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
 }
 
+.author-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin: 0;
+}
+
+.author-role {
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+/* ============ BOOTSTRAP BUTTON OVERRIDES ============ */
+/* Double-class selector for higher specificity than Bootstrap defaults */
+.btn.btn-primary {
+  background: var(--gradient);
+  border: none;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(26, 108, 255, 0.3);
+}
+
+.btn.btn-primary:hover,
+.btn.btn-primary:focus {
+  background: var(--gradient);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(26, 108, 255, 0.4);
+}
+
+.btn.btn-outline-primary {
+  color: var(--primary);
+  border-color: var(--primary);
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn.btn-outline-primary:hover,
+.btn.btn-outline-primary:focus {
+  background: var(--primary);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ============ UTILITIES ============ */
 ::selection {
   background-color: var(--primary);
   color: #fff;
 }
 
-/* CTA card text always white (blue gradient bg) */
-.cta-card h1,
+/* CTA card content is always white on blue gradient */
 .cta-card h2,
 .cta-card h3,
 .cta-card p {
-  color: #fff !important;
+  color: #fff;
 }
